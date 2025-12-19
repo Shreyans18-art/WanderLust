@@ -1,4 +1,4 @@
-# 🏠 WanderLust - AirBNB Clone
+# 🏠 WanderLust - Made Booking Easy
 
 Welcome to **WanderLust**, a full-stack AirBNB-inspired web application for listing, signup,reviews, searching(will be available soon), and booking(will be available soon) unique places to stay!  
 Built with Node.js, Express, MongoDB, EJS, and Cloudinary.
