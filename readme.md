@@ -30,15 +30,6 @@ Built with Node.js, Express, MongoDB, EJS, and Cloudinary.
 
 ---
 
-## 📸 Screenshots
-
-![WanderLust Banner](https://github.com/sanket-singh-sameer/SamRooms/blob/5bc6af29176648d0b1488954f7de6130c21a4963/assets/readme/listingPage.png?raw=true)
-
-![WanderLust Banner](https://github.com/sanket-singh-sameer/SamRooms/blob/5bc6af29176648d0b1488954f7de6130c21a4963/assets/readme/showPage.png?raw=true)
-
-![WanderLust Banner](https://github.com/sanket-singh-sameer/SamRooms/blob/5bc6af29176648d0b1488954f7de6130c21a4963/assets/readme/newPage.png?raw=true)
-
----
 
 ## 🌟 Inspiration
 
