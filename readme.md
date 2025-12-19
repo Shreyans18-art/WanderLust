@@ -3,8 +3,6 @@
 Welcome to **WanderLust**, a full-stack AirBNB-inspired web application for listing, signup,reviews, searching(will be available soon), and booking(will be available soon) unique places to stay!  
 Built with Node.js, Express, MongoDB, EJS, and Cloudinary.
 
-![WanderLust Banner](https://github.com/sanket-singh-sameer/SamRooms/blob/5bc6af29176648d0b1488954f7de6130c21a4963/assets/readme/banner.png?raw=true)
-
 ---
 
 ## 🚀 Features
